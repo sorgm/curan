@@ -87,9 +87,9 @@ siehe [Family Members](Family-Members.md)
 
 ## Repository-Modell
 
-Jedes Familienmitglied besitzt ein eigenes Repository.
+Jedes Familienmitglied besitzt ein eigenes Hauptverzeichnis im Curan Monorepo.
 
-Ein Personen-Repository enthält mindestens:
+Ein solches Verzeichnis agiert als Personen-Repository und enthält mindestens:
 - Identität
 - Harnisch
 - Berechtigungen
